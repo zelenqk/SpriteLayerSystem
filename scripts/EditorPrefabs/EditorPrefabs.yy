@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"EditorPrefabs",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"EditorPrefabs",
+  "parent":{
+    "name":"GUI",
+    "path":"folders/Editor/GUI.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

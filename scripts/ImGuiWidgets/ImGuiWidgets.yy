@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ImGuiWidgets",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ImGuiWidgets",
+  "parent":{
+    "name":"Classes",
+    "path":"folders/Editor/Libraries/gmGui/Classes.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

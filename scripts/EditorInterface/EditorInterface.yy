@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"EditorInterface",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"EditorInterface",
+  "parent":{
+    "name":"GUI",
+    "path":"folders/Editor/GUI.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

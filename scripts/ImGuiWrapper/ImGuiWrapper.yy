@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ImGuiWrapper",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ImGuiWrapper",
+  "parent":{
+    "name":"Classes",
+    "path":"folders/Editor/Libraries/gmGui/Classes.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

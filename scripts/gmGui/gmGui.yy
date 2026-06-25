@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"gmGui",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"gmGui",
+  "parent":{
+    "name":"gmGui",
+    "path":"folders/Editor/Libraries/gmGui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

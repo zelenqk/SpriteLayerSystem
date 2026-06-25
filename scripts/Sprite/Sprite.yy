@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Sprite",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Sprite",
+  "parent":{
+    "name":"SPL",
+    "path":"folders/SPL.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

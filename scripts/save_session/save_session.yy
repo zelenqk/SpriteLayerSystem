@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"save_session",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"save_session",
+  "parent":{
+    "name":"Util",
+    "path":"folders/Editor/Util.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

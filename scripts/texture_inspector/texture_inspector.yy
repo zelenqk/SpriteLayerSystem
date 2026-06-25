@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"texture_inspector",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"texture_inspector",
+  "parent":{
+    "name":"widgets",
+    "path":"folders/Editor/GUI/widgets.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

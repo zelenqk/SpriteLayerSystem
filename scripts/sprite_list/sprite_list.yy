@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"sprite_list",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"sprite_list",
+  "parent":{
+    "name":"widgets",
+    "path":"folders/Editor/GUI/widgets.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

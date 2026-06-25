@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"get_open_filename_external",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"get_open_filename_external",
+  "parent":{
+    "name":"Util",
+    "path":"folders/Editor/Util.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

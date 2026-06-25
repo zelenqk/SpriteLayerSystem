@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"add_sprite",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"add_sprite",
+  "parent":{
+    "name":"Util",
+    "path":"folders/Editor/Util.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
